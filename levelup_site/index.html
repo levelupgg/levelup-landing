@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LevelUp — 게이머 크리에이터 파트너</title>
+  <meta name="description" content="MCN을 넘어, 크리에이터의 제작·운영·수익화 파트너" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --blue:#1E90FF; --gold:#FFD700; --ink:#0B0B0F; }
+    body{ font-family:'Noto Sans KR',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,'Apple SD Gothic Neo','Malgun Gothic','맑은 고딕',sans-serif; background:#0B0B0F; color:#fff; }
+    .container{ max-width:1120px; }
+    .glass{ background:rgba(255,255,255,0.06); backdrop-filter: blur(10px); }
+    a.btn{ display:inline-block; padding:.8rem 1.2rem; border-radius:14px; font-weight:700 }
+  </style>
+</head>
+<body>
+  <header class="sticky top-0 z-50 bg-[#0B0B0F]/80 backdrop-blur">
+    <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+      <span class="text-2xl font-extrabold"><span style="color:var(--blue)">Level</span>Up</span>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-gray-300">
+        <a href="#features" class="hover:text-white">특징</a>
+        <a href="#plans" class="hover:text-white">파트너십</a>
+        <a href="#memberships" class="hover:text-white">멤버십</a>
+        <a href="#contact" class="hover:text-white">문의</a>
+      </nav>
+      <a href="#contact" class="btn md:inline-block hidden" style="background:var(--blue); color:#000;">시작하기</a>
+    </div>
+  </header>
+
+  <section class="relative">
+    <div class="container mx-auto px-6 pt-16 pb-12 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">MCN을 넘어,
+          <span style="color:var(--blue)">크리에이터의 제작·운영·수익화</span> 파트너</h1>
+        <p class="mt-5 text-gray-300">편집자 한 명 값으로, 전문 팀 전체의 효과. 꾸준한 업로드와 확실한 성장을 LevelUp이 함께 만듭니다.</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#plans" class="btn" style="background:var(--blue); color:#000;">파트너십 보기</a>
+          <a href="#memberships" class="btn" style="border:1px solid #ffffff33">멤버십 보기</a>
+        </div>
+        <div class="mt-6 text-sm text-gray-400">노션 랜딩: <a class="underline hover:text-white" href="https://levelup.notion.site" target="_blank" rel="noreferrer">levelup.notion.site</a></div>
+      </div>
+      <div class="glass rounded-3xl p-6 border border-white/10">
+        <div class="grid grid-cols-2 gap-4 text-center">
+          <div class="p-5 rounded-2xl bg-black/40 border border-white/10">
+            <div class="text-3xl font-extrabold" style="color:var(--gold)">+CTR</div>
+            <p class="text-gray-300 mt-1">썸네일 A/B & 데이터</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-black/40 border border-white/10">
+            <div class="text-3xl font-extrabold" style="color:var(--blue)">+Reach</div>
+            <p class="text-gray-300 mt-1">쇼츠 재활용</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-black/40 border border-white/10">
+            <div class="text-3xl font-extrabold">+Revenue</div>
+            <p class="text-gray-300 mt-1">스폰서/굿즈</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-black/40 border border-white/10">
+            <div class="text-3xl font-extrabold">Always</div>
+            <p class="text-gray-300 mt-1">업로드 안정성</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10 text-center text-gray-500 text-sm">
+    © <span id="y"></span> LevelUp. All rights reserved.
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
